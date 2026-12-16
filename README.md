@@ -1,0 +1,104 @@
+# PhoneDev
+
+**Build and release Android apps from only a phone. No PC. No Android Studio. No credit card.**
+
+PhoneDev is a ready-made kit for students who have a phone but no computer:
+a working Android app template, a pre-set APK build, an AI skill that teaches
+your AI assistant the phone-only workflow, a checker that catches common
+mistakes before the build fails, and plain-English guides written for a
+phone screen.
+
+## Who this is for
+
+- Students whose only computer is an Android phone
+- Beginners who tried GitHub Actions once, hit a red build, and gave up
+- Anyone who wants a real, installable APK without buying a PC first
+
+## What you need
+
+| Needed | Not needed |
+| --- | --- |
+| A phone with internet | A PC or laptop |
+| A free GitHub account | Android Studio |
+| 15 minutes | A credit card |
+
+## Three ways to use PhoneDev
+
+### 1. No AI install — easiest
+Copy the `template/` folder into your own new GitHub repository, move the
+workflow file into place (one step, explained in the guide), and every push
+builds your APK automatically on GitHub. Download it from the Actions tab
+and install it on your phone.
+
+### 2. Phone AI apps — ChatGPT, Gemini, Claude
+Skills cannot be installed inside chat apps, so PhoneDev ships a copy-paste
+**Prompt Pack** in `prompts/`. Paste one prompt and the AI follows the
+phone-only rules: whole files, exact paths, no PC assumptions.
+
+### 3. AI coding agents — Codex, Claude Code, Copilot, Gemini CLI, Cursor, OpenCode
+The `AGENTS.md` file in this repo and the skill in `skills/phone-apk-build/`
+teach repo-reading agents how you work: phone only, free tools only, check
+before building, never commit secrets.
+
+Compatibility is stated honestly: a tool is marked **Tested** only after it
+has really been run with PhoneDev. Everything else is "compatible" by format.
+
+## Quick start (phone browser only)
+
+1. Create a new empty repository on GitHub from your phone browser.
+2. Copy everything inside `template/` into it.
+3. Move `github-workflows/build-apk.yml` to `.github/workflows/build-apk.yml`.
+4. Open the **Actions** tab and watch your first APK build.
+5. Download the APK artifact and install it. That is your app.
+
+Full step-by-step with every tap explained: [docs/getting-started.md](docs/getting-started.md)
+
+## What is inside
+
+- `template/` — a small, working Android app (plain Java, no heavy libraries,
+  so it builds fast and runs on old phones)
+- `template/github-workflows/` — ready APK build + release workflows
+- `skills/phone-apk-build/` — the AI skill (open Agent Skills format)
+- `prompts/` — copy-paste prompts for ChatGPT, Gemini and Claude phone apps
+- `scripts/check.py` — pre-build checker: secret leaks, stale version,
+  package mismatch, missing workflow. Plain-English report
+- `scripts/rename.py` — safely rename the app name and package together
+- `docs/` — getting started, common errors, renaming guide
+
+## Before you build, run the checker
+
+```bash
+python3 scripts/check.py template
+```
+
+It scores your project and tells you exactly what to fix, in plain English,
+before GitHub gives you a red build with a scary log.
+
+## Proof it works
+
+PhoneDev is not theory. Its maintainer builds real apps from a phone:
+a browser, a file manager, Telegram bots and games — all without a PC.
+The mistakes in `docs/common-errors.md` are real mistakes, already made,
+so you do not have to make them.
+
+## Roadmap
+
+- **V1 (this release):** template + APK build + 1 skill + prompt pack + checker + guides
+- **V2:** Doctor Report (repo score out of 100), rename wizard, three templates
+  (Lite Java, Kotlin Compose, Web-to-APK), faster cached builds
+- **V3:** F-Droid / Obtainium friendly releases, Play Store preparation,
+  phone-debugging skill, showcase of apps built with PhoneDev
+
+## Contributing
+
+Issues and pull requests are welcome — especially new common errors you hit
+on your phone, with the fix. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If PhoneDev helped you ship your first APK from a phone, a star helps other
+phone-only students find it.
+
+## License
+
+MIT — free to use, copy and build on. See [LICENSE](LICENSE).
+
+Made by [Mexo](https://github.com/mexoceo), from a phone.

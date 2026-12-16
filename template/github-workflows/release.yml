@@ -1,0 +1,33 @@
+name: Release APK
+on:
+  push:
+    tags: [ 'v*' ]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      # An unsigned release APK cannot be installed on a phone, so V1
+      # publishes the debug-signed APK: it installs immediately.
+      # Before sharing widely, switch to your own signing key stored in
+      # GitHub Secrets — CI debug keys change between runs, so a new
+      # release may not install over the old one.
+      - name: Build installable APK
+        run: gradle assembleDebug --stacktrace
+      - name: Name the APK after the tag
+        run: cp app/build/outputs/apk/debug/app-debug.apk "app-${{ github.ref_name }}.apk"
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: app-${{ github.ref_name }}.apk
