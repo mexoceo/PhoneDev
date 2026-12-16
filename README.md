@@ -43,6 +43,34 @@ before building, never commit secrets.
 Compatibility is stated honestly: a tool is marked **Tested** only after it
 has really been run with PhoneDev. Everything else is "compatible" by format.
 
+## Install the AI skill
+
+One command installs the skill into your agent (Codex, Claude Code, Cursor,
+Copilot, Gemini CLI and more):
+
+```bash
+npx skills add mexoceo/PhoneDev
+```
+
+Or copy the `skills/phone-apk-build/` folder yourself into the folder your
+agent scans:
+
+| Agent | Copy the skill folder into |
+| --- | --- |
+| Claude Code | `.claude/skills/` in your project, or `~/.claude/skills/` |
+| Codex | `.agents/skills/` in your project, or `~/.agents/skills/` |
+| Cursor | `.agents/skills/` or `.cursor/skills/` |
+| GitHub Copilot | `.github/skills/`, `.agents/skills/` or `.claude/skills/` |
+| Gemini CLI | `.gemini/skills/` or `.agents/skills/` |
+| OpenCode | `.agents/skills/` |
+
+This repo already contains ready copies in `.agents/skills/` and
+`.claude/skills/`, so opening this repo in Codex, Cursor, Copilot,
+Gemini CLI or Claude Code picks the skill up with no install step.
+
+Phone AI apps (ChatGPT, Gemini, Claude) cannot install skills. Use the
+copy-paste prompts in `prompts/` instead — same rules, no install.
+
 ## Quick start (phone browser only)
 
 1. Create a new empty repository on GitHub from your phone browser.
