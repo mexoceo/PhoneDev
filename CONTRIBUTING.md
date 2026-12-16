@@ -18,3 +18,8 @@ help them most:
 5. Never commit secrets, keystores with real passwords, or API keys.
 
 Open an issue first for big changes so we can agree on the shape.
+
+After editing the skill in `skills/phone-apk-build/`, run
+`python3 scripts/sync_skills.py` so the `.agents/skills/` and
+`.claude/skills/` copies stay identical, then run the tests:
+`python3 tests/test_check.py`.

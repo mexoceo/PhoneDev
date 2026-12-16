@@ -102,10 +102,18 @@ python3 scripts/check.py template
 It scores your project and tells you exactly what to fix, in plain English,
 before GitHub gives you a red build with a scary log.
 
+## Watch it work
+
+- [How to use PhoneDev (28s demo)](PhoneDev-How-To-Use-Demo.mp4) —
+  template to installed APK, step by step
+- [Use PhoneDev on any AI (30s demo)](PhoneDev-Use-On-AI-Demo.mp4) —
+  prompt paste, idea, whole files back, APK build
+
 ## Proof it works
 
 PhoneDev is not theory. Its maintainer builds real apps from a phone:
-a browser, a file manager, Telegram bots and games — all without a PC.
+a [browser](https://github.com/mexoceo/Browser), a file manager,
+Telegram bots and games — all without a PC.
 The mistakes in `docs/common-errors.md` are real mistakes, already made,
 so you do not have to make them.
 
