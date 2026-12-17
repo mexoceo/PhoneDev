@@ -1,4 +1,16 @@
-# PhoneDev
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,35:3b0f6e,70:7c3aed,100:06b6d4&height=240&section=header&text=PhoneDev&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Build%20Android%20apps%20from%20only%20a%20phone&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="PhoneDev header"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=No+PC.+No+Android+Studio.+No+credit+card.;Template+%E2%80%A2+APK+build+%E2%80%A2+AI+skill+%E2%80%A2+Checker;Your+phone+is+enough.+Start+building+today." alt="Typing intro"/></a>
+
+<p>
+  <img src="https://img.shields.io/badge/Android-APK%20build-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-Automatic%20builds-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/AI%20Skill-Open%20format-7c3aed?style=for-the-badge&logo=openai&logoColor=white" alt="AI Skill"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-06b6d4?style=for-the-badge" alt="MIT License"/></a>
+  <img src="https://img.shields.io/github/stars/mexoceo/PhoneDev?style=for-the-badge&color=7c3aed&logo=github" alt="Stars"/>
+</p>
 
 **Build and release Android apps from only a phone. No PC. No Android Studio. No credit card.**
 
@@ -7,6 +19,8 @@ a working Android app template, a pre-set APK build, an AI skill that teaches
 your AI assistant the phone-only workflow, a checker that catches common
 mistakes before the build fails, and plain-English guides written for a
 phone screen.
+
+</div>
 
 ## Who this is for
 
@@ -158,4 +172,10 @@ phone-only students find it.
 
 MIT — free to use, copy and build on. See [LICENSE](LICENSE).
 
-Made by [Mexo](https://github.com/mexoceo), from a phone.
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:0d0221&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
+
+**Made by [Mexo](https://github.com/mexoceo), from a phone. ⭐ Star it if it helped you ship your first APK.**
+
+</div>
