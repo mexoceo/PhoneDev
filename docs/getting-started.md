@@ -39,9 +39,13 @@ You need: a phone, internet, a free GitHub account. Nothing else.
 - Rename name + package together: see [rename-your-app.md](rename-your-app.md)
 - Before every push, if you can run Python (Termux or any AI agent),
   run the checker: `python3 scripts/check.py .`
+- Want a health score? `python3 scripts/doctor.py .` scores your
+  project out of 100 and names every fix.
 
 ## Releasing a version people can download
-1. Bump `versionCode` and `versionName` in `app/build.gradle`.
+1. Bump the version: `python3 scripts/bump_version.py . --yes`
+   (or edit `versionCode` and `versionName` in `app/build.gradle` by hand).
+   `versionCode` must go up by at least 1, every release.
 2. Move `github-workflows/release.yml` to `.github/workflows/release.yml` once.
 3. Create a tag like `v1.0` (Releases → Draft a new release → choose tag).
 4. The release workflow builds the APK and attaches it to the release page.

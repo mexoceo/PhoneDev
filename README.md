@@ -91,6 +91,11 @@ Full step-by-step with every tap explained: [docs/getting-started.md](docs/getti
 - `scripts/check.py` — pre-build checker: secret leaks, stale version,
   package mismatch, missing workflow. Plain-English report
 - `scripts/rename.py` — safely rename the app name and package together
+- `scripts/doctor.py` — Doctor Report: scores your project out of 100
+  (README, license, workflow, secrets, version, icon, signing) with a
+  plain-English fix for every point lost
+- `scripts/bump_version.py` — bump `versionCode` + `versionName` safely
+  before a release (dry run first, `--yes` to apply)
 - `docs/` — getting started, common errors, renaming guide
 
 ## Before you build, run the checker
@@ -99,8 +104,24 @@ Full step-by-step with every tap explained: [docs/getting-started.md](docs/getti
 python3 scripts/check.py template
 ```
 
-It scores your project and tells you exactly what to fix, in plain English,
-before GitHub gives you a red build with a scary log.
+It tells you exactly what to fix, in plain English, before GitHub gives
+you a red build with a scary log.
+
+## How healthy is your project? Run the Doctor
+
+```bash
+python3 scripts/doctor.py template
+```
+
+The Doctor scores a project out of 100 and names the fix for every point
+lost — missing license, workflow not switched on, package still
+`com.example.*`, no signing plan. The template itself scores 73/100 on
+purpose: those lost points are exactly the steps that make it *your* app.
+Before a release, bump the version safely:
+
+```bash
+python3 scripts/bump_version.py . --yes
+```
 
 ## Watch it work
 
@@ -120,8 +141,8 @@ so you do not have to make them.
 ## Roadmap
 
 - **V1 (this release):** template + APK build + 1 skill + prompt pack + checker + guides
-- **V2:** Doctor Report (repo score out of 100), rename wizard, three templates
-  (Lite Java, Kotlin Compose, Web-to-APK), faster cached builds
+- **V2 (in progress):** Doctor Report ✅ (2026-12-17), version-bump helper ✅,
+  rename wizard, three templates (Lite Java, Kotlin Compose, Web-to-APK)
 - **V3:** F-Droid / Obtainium friendly releases, Play Store preparation,
   phone-debugging skill, showcase of apps built with PhoneDev
 

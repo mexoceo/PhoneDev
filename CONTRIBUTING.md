@@ -22,4 +22,5 @@ Open an issue first for big changes so we can agree on the shape.
 After editing the skill in `skills/phone-apk-build/`, run
 `python3 scripts/sync_skills.py` so the `.agents/skills/` and
 `.claude/skills/` copies stay identical, then run the tests:
-`python3 tests/test_check.py`.
+`python3 tests/test_check.py`. Also run
+`python3 scripts/doctor.py .` — the kit should stay at 100/100.

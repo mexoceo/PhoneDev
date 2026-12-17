@@ -1,0 +1,11 @@
+*.apk
+*.aab
+*.keystore
+*.jks
+build/
+.gradle/
+local.properties
+.env
+key.properties
+__pycache__/
+.DS_Store

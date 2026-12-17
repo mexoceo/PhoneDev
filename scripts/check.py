@@ -18,6 +18,9 @@ TEXT_EXT = {".java", ".kt", ".xml", ".gradle", ".properties", ".md", ".yml", ".y
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "."
+    if root in ("-h", "--help"):
+        print(__doc__)
+        return 0
     if not os.path.isdir(root):
         print(f"ERROR: folder not found: {root}")
         return 1
@@ -28,7 +31,7 @@ def main():
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
         for fn in filenames:
-            if os.path.splitext(fn)[1] not in TEXT_EXT:
+            if os.path.splitext(fn)[1] not in TEXT_EXT and fn not in {".env", "key.properties"}:
                 continue
             path = os.path.join(dirpath, fn)
             try:

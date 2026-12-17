@@ -1,0 +1,12 @@
+# Keeps the template's Android Gradle Plugin and workflow actions fresh.
+# Dependabot opens a pull request; nothing merges by itself.
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/template"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
